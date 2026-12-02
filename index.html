@@ -25,149 +25,61 @@
     align-items: center;
     padding: 16px;
   }
-  h1 {
-    font-size: 1.6rem;
-    margin-bottom: 8px;
-    text-align: center;
-  }
-  .subtitle {
-    font-size: 0.9rem;
-    opacity: 0.8;
-    margin-bottom: 20px;
-    text-align: center;
-  }
+  h1 { font-size: 1.6rem; margin-bottom: 8px; text-align: center; }
+  .subtitle { font-size: 0.9rem; opacity: 0.8; margin-bottom: 20px; text-align: center; }
   #startBtn {
-    background: var(--teal);
-    color: #000;
-    border: none;
-    padding: 16px 32px;
-    font-size: 1.2rem;
-    font-weight: bold;
-    border-radius: 50px;
-    cursor: pointer;
-    margin-bottom: 20px;
+    background: var(--teal); color: #000; border: none;
+    padding: 16px 32px; font-size: 1.2rem; font-weight: bold;
+    border-radius: 50px; cursor: pointer; margin-bottom: 20px;
   }
   #startBtn:active { transform: scale(0.97); }
-  #status {
-    font-size: 1.1rem;
-    min-height: 1.4em;
-    margin-bottom: 12px;
-    text-align: center;
-  }
+  #status { font-size: 1.1rem; min-height: 1.4em; margin-bottom: 12px; text-align: center; }
   .meter-container {
-    width: 100%;
-    max-width: 400px;
-    height: 80px;
-    background: var(--card);
-    border-radius: 12px;
-    position: relative;
-    margin-bottom: 20px;
-    overflow: hidden;
+    width: 100%; max-width: 400px; height: 80px;
+    background: var(--card); border-radius: 12px;
+    position: relative; margin-bottom: 20px; overflow: hidden;
   }
   .meter-bar {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 4px;
+    position: absolute; top: 50%; left: 0; right: 0; height: 4px;
     background: linear-gradient(to right, var(--red), var(--green), var(--red));
     transform: translateY(-50%);
   }
   .needle {
-    position: absolute;
-    top: 10px;
-    bottom: 10px;
-    width: 4px;
-    background: white;
-    border-radius: 2px;
-    left: 50%;
-    transform: translateX(-50%);
-    transition: left 0.1s ease-out;
+    position: absolute; top: 10px; bottom: 10px; width: 4px;
+    background: white; border-radius: 2px; left: 50%;
+    transform: translateX(-50%); transition: left 0.08s ease-out;
   }
   .center-mark {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: var(--teal);
-    left: 50%;
-    transform: translateX(-50%);
+    position: absolute; top: 0; bottom: 0; width: 2px;
+    background: var(--teal); left: 50%; transform: translateX(-50%);
   }
   .cents-display {
-    font-size: 3rem;
-    font-weight: bold;
-    text-align: center;
-    margin-bottom: 8px;
-    min-height: 3.5rem;
+    font-size: 3rem; font-weight: bold; text-align: center;
+    margin-bottom: 8px; min-height: 3.5rem;
   }
   .cents-display.in-tune { color: var(--green); }
   .cents-display.flat { color: var(--amber); }
   .cents-display.sharp { color: var(--red); }
-  .direction {
-    font-size: 1.3rem;
-    font-weight: bold;
-    text-align: center;
-    min-height: 1.6em;
-    margin-bottom: 20px;
-  }
+  .direction { font-size: 1.3rem; font-weight: bold; text-align: center; min-height: 1.6em; margin-bottom: 20px; }
   .strings {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    width: 100%;
-    max-width: 400px;
-    margin-bottom: 20px;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 10px; width: 100%; max-width: 400px; margin-bottom: 20px;
   }
   .string-btn {
-    background: var(--card);
-    color: var(--text);
-    border: 2px solid transparent;
-    border-radius: 12px;
-    padding: 14px 8px;
-    font-size: 1rem;
-    font-weight: bold;
-    cursor: pointer;
-    text-align: center;
+    background: var(--card); color: var(--text); border: 2px solid transparent;
+    border-radius: 12px; padding: 14px 8px; font-size: 1rem;
+    font-weight: bold; cursor: pointer; text-align: center;
   }
-  .string-btn.selected {
-    border-color: var(--teal);
-    background: #24303a;
-  }
-  .string-btn .note {
-    display: block;
-    font-size: 1.4rem;
-  }
-  .string-btn .label {
-    font-size: 0.75rem;
-    opacity: 0.8;
-  }
-  .controls {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-  }
+  .string-btn.selected { border-color: var(--teal); background: #24303a; }
+  .string-btn .note { display: block; font-size: 1.4rem; }
+  .string-btn .label { font-size: 0.75rem; opacity: 0.8; }
+  .controls { display: flex; gap: 10px; margin-bottom: 20px; }
   button.secondary {
-    background: var(--card);
-    color: var(--text);
-    border: 1px solid #333;
-    padding: 12px 20px;
-    border-radius: 30px;
-    font-size: 1rem;
-    cursor: pointer;
+    background: var(--card); color: var(--text); border: 1px solid #333;
+    padding: 12px 20px; border-radius: 30px; font-size: 1rem; cursor: pointer;
   }
-  .instructions {
-    font-size: 0.85rem;
-    opacity: 0.7;
-    text-align: center;
-    max-width: 400px;
-    line-height: 1.4;
-  }
-  #freq {
-    font-size: 0.9rem;
-    opacity: 0.7;
-    text-align: center;
-    margin-bottom: 8px;
-  }
+  .instructions { font-size: 0.85rem; opacity: 0.7; text-align: center; max-width: 400px; line-height: 1.4; }
+  #freq { font-size: 0.9rem; opacity: 0.7; text-align: center; margin-bottom: 8px; }
 </style>
 </head>
 <body>
@@ -187,9 +99,7 @@
     <div class="needle" id="needle"></div>
   </div>
 
-  <div class="strings" id="strings">
-    <!-- filled by JS -->
-  </div>
+  <div class="strings" id="strings"></div>
 
   <div class="controls">
     <button class="secondary" id="playBtn">Ouvir nota alvo</button>
@@ -228,7 +138,6 @@ const needle = document.getElementById("needle");
 const stringsContainer = document.getElementById("strings");
 const playBtn = document.getElementById("playBtn");
 
-// Build string buttons
 STRINGS.forEach((s, idx) => {
   const btn = document.createElement("button");
   btn.className = "string-btn" + (idx === 0 ? " selected" : "");
@@ -260,16 +169,19 @@ startBtn.onclick = async () => {
   }
   try {
     audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioContext.state === "suspended") await audioContext.resume();
     mediaStream = await navigator.mediaDevices.getUserMedia({
       audio: {
         echoCancellation: false,
         noiseSuppression: false,
-        autoGainControl: false
+        autoGainControl: false,
+        channelCount: 1
       }
     });
     const source = audioContext.createMediaStreamSource(mediaStream);
     analyser = audioContext.createAnalyser();
-    analyser.fftSize = 2048;
+    analyser.fftSize = 4096;
+    analyser.smoothingTimeConstant = 0.0;
     source.connect(analyser);
     isListening = true;
     startBtn.textContent = "Desligar Microfone";
@@ -283,62 +195,78 @@ startBtn.onclick = async () => {
 
 function stopListening() {
   if (rafId) cancelAnimationFrame(rafId);
-  if (mediaStream) {
-    mediaStream.getTracks().forEach(t => t.stop());
-  }
+  if (mediaStream) mediaStream.getTracks().forEach(t => t.stop());
   isListening = false;
   startBtn.textContent = "Ligar Microfone";
   statusEl.textContent = "Microfone desligado";
   resetDisplay();
 }
 
-function autoCorrelate(buf, sampleRate) {
+// YIN-style pitch detection (mais robusto para violão)
+function detectPitch(buf, sampleRate) {
   const SIZE = buf.length;
   let rms = 0;
-  for (let i = 0; i < SIZE; i++) {
-    rms += buf[i] * buf[i];
-  }
+  for (let i = 0; i < SIZE; i++) rms += buf[i] * buf[i];
   rms = Math.sqrt(rms / SIZE);
-  if (rms < 0.005) return -1;
+  if (rms < 0.008) return -1;
 
-  const minLag = Math.floor(sampleRate / 450);
-  const maxLag = Math.floor(sampleRate / 70);
-  if (maxLag >= SIZE - 1) return -1;
+  const minFreq = 70;
+  const maxFreq = 450;
+  const tauMin = Math.floor(sampleRate / maxFreq);
+  const tauMax = Math.min(Math.floor(sampleRate / minFreq), Math.floor(SIZE / 2) - 1);
 
-  let bestLag = -1;
-  let bestCorr = -1;
+  if (tauMax <= tauMin) return -1;
 
-  for (let lag = minLag; lag <= maxLag; lag++) {
-    let corr = 0;
-    for (let i = 0; i < SIZE - lag; i++) {
-      corr += buf[i] * buf[i + lag];
+  const diff = new Float32Array(tauMax + 1);
+  for (let tau = tauMin; tau <= tauMax; tau++) {
+    let sum = 0;
+    for (let i = 0; i < SIZE - tau; i++) {
+      const d = buf[i] - buf[i + tau];
+      sum += d * d;
     }
-    if (corr > bestCorr) {
-      bestCorr = corr;
-      bestLag = lag;
+    diff[tau] = sum;
+  }
+
+  const cmnd = new Float32Array(tauMax + 1);
+  cmnd[0] = 1;
+  let running = 0;
+  for (let tau = 1; tau <= tauMax; tau++) {
+    running += diff[tau];
+    cmnd[tau] = running === 0 ? 1 : (diff[tau] * tau) / running;
+  }
+
+  const threshold = 0.15;
+  let tauEst = -1;
+  for (let tau = tauMin; tau <= tauMax; tau++) {
+    if (cmnd[tau] < threshold) {
+      while (tau + 1 <= tauMax && cmnd[tau + 1] < cmnd[tau]) tau++;
+      tauEst = tau;
+      break;
     }
   }
 
-  if (bestLag < 0 || bestCorr < 0.01) return -1;
-
-  let prev = bestCorr;
-  if (bestLag > minLag) {
-    prev = 0;
-    for (let i = 0; i < SIZE - (bestLag - 1); i++) prev += buf[i] * buf[i + bestLag - 1];
-  }
-  let next = bestCorr;
-  if (bestLag < maxLag) {
-    next = 0;
-    for (let i = 0; i < SIZE - (bestLag + 1); i++) next += buf[i] * buf[i + bestLag + 1];
+  if (tauEst === -1) {
+    let minVal = Infinity;
+    for (let tau = tauMin; tau <= tauMax; tau++) {
+      if (cmnd[tau] < minVal) {
+        minVal = cmnd[tau];
+        tauEst = tau;
+      }
+    }
+    if (minVal > 0.4) return -1;
   }
 
-  const a = (prev + next - 2 * bestCorr) / 2;
-  const b = (next - prev) / 2;
-  let refinedLag = bestLag;
-  if (a !== 0) refinedLag = bestLag - b / (2 * a);
+  const prev = tauEst > 0 ? cmnd[tauEst - 1] : cmnd[tauEst];
+  const curr = cmnd[tauEst];
+  const next = tauEst < tauMax ? cmnd[tauEst + 1] : cmnd[tauEst];
+  const denom = 2 * (prev - 2 * curr + next);
+  let refined = tauEst;
+  if (denom !== 0) {
+    refined = tauEst + (prev - next) / denom;
+  }
 
-  const freq = sampleRate / refinedLag;
-  if (freq < 70 || freq > 450) return -1;
+  const freq = sampleRate / refined;
+  if (freq < minFreq || freq > maxFreq) return -1;
   return freq;
 }
 
@@ -347,12 +275,15 @@ function updatePitch() {
 
   const buf = new Float32Array(analyser.fftSize);
   analyser.getFloatTimeDomainData(buf);
-  const freq = autoCorrelate(buf, audioContext.sampleRate);
+  const freq = detectPitch(buf, audioContext.sampleRate);
 
   if (freq === -1) {
-    if (directionEl.textContent && !directionEl.textContent.includes("Toque")) {
+    if (!directionEl.textContent || directionEl.textContent.includes("Toque") || directionEl.textContent === "") {
       directionEl.textContent = "Toque a corda...";
     }
+    centsEl.textContent = "--";
+    centsEl.className = "cents-display";
+    freqEl.textContent = "";
   } else {
     const target = selectedString.freq;
     const cents = 1200 * Math.log2(freq / target);
@@ -364,9 +295,9 @@ function updatePitch() {
 
 function updateUI(freq, cents) {
   const absCents = Math.abs(cents);
-  freqEl.textContent = `${freq.toFixed(1)} Hz`;
+  freqEl.textContent = freq.toFixed(1) + " Hz";
 
-  if (absCents <= 5) {
+  if (absCents <= 8) {
     centsEl.textContent = "AFINADO!";
     centsEl.className = "cents-display in-tune";
     directionEl.textContent = "Perfeito!";
@@ -389,7 +320,6 @@ function updateUI(freq, cents) {
   needle.style.left = percent + "%";
 }
 
-// Play target tone
 let oscillator = null;
 playBtn.onclick = () => {
   if (!audioContext) {
@@ -405,7 +335,7 @@ playBtn.onclick = () => {
   const gain = audioContext.createGain();
   oscillator.type = "sine";
   oscillator.frequency.value = selectedString.freq;
-  gain.gain.value = 0.3;
+  gain.gain.value = 0.25;
   oscillator.connect(gain);
   gain.connect(audioContext.destination);
   oscillator.start();
